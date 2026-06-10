@@ -1,10 +1,17 @@
 'use client'
 
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
-import { Code, FileJson, Database, Calculator, ArrowRight, Link2 } from 'lucide-react'
+import { Code, FileJson, Database, Calculator, ArrowRight, Link2, Users } from 'lucide-react'
 import Link from 'next/link'
 
 const tools = [
+  {
+    title: 'Discord Member Pruner',
+    description: 'Identify and remove inactive members from your Discord server.',
+    icon: Users,
+    href: '/dashboard/tools/discord-pruner',
+    color: 'bg-indigo-500'
+  },
   {
     title: 'JSON Formatter',
     description: 'Format, validate, minify, and analyze JSON data with syntax highlighting and error detection.',

@@ -90,4 +90,20 @@ export class Env {
   static get bypassDbCreditChecks(): boolean {
     return Env.isDevelopment || envOptional('BYPASS_DB_CREDIT_CHECKS') === 'true';
   }
+
+  static get firebaseProjectId(): string | undefined {
+    return envOptional('NEXT_PUBLIC_FIREBASE_PROJECT_ID');
+  }
+
+  static get firebaseClientEmail(): string | undefined {
+    return envOptional('FIREBASE_CLIENT_EMAIL');
+  }
+
+  static get firebasePrivateKey(): string | undefined {
+    return envOptional('FIREBASE_PRIVATE_KEY');
+  }
+
+  static get isProduction(): boolean {
+    return Env.isProd;
+  }
 }
